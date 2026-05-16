@@ -1,0 +1,10 @@
+A minimal dhcp client implementation.
+
+  ./dhcpee [interface]
+
+Bring the interface up
+Request address
+Set address
+Set mtu
+Bye
+
